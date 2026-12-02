@@ -13,8 +13,9 @@ name: Build
 #            carry it); the installer installs the one for the disc as burnout
 #   tools/   extract-image, which checks and unpacks the player's disc image
 on:
-  push:
-    branches: [main]
+  # TEMPORARY on the fork: the push trigger is off so registration work
+  # does not start the eight jobs that need ASSETS_TOKEN. Rest upstream
+  # keeps its original triggers.
   workflow_dispatch:
     inputs:
       job:
